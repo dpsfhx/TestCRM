@@ -1,0 +1,31 @@
+﻿@model SystemModule.Pages.CodeQuality.SonarQubeMetricModel
+
+<div class="row" style="background-color:#efefef;padding-top:10px;padding-bottom:10px">
+
+    <div class="col-md-10">
+        <h5>SonarQube Issues</h5>
+    </div>
+
+    <div class="col-md-2 mb-2">
+        <form method="post" action="/system/CodeQuality?handler=ChangeEnvironment">
+            @Html.AntiForgeryToken()
+            <select asp-for="Environment" class="form-control" onchange="this.form.submit()">
+                <option value="CRM-prod">FHX-CRM</option>
+                <option value="CRM-LoanApp">CRM-LoanApp</option>
+                <option value="FHX-Main-Website">FHX-Main-Website</option>
+                <option value="FHXMAP">FHX-MAP</option>
+                <option value="FHX-Service-App">FHX-Service-App</option>
+            </select>
+        </form>
+    </div>
+
+    @foreach (var metric in Model.Metrics)
+    {
+        <div class="col-md-3 mb-3">
+            <div class="bg-white rounded-xl shadow p-4 text-center">
+                <div class="fw-bold @(metric.BestValue ? "" : "text-danger")">@metric.Value</div>
+                <div>@metric.Label</div>
+            </div>
+        </div>
+    }
+</div>

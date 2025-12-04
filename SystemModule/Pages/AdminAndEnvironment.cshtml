@@ -1,0 +1,66 @@
+﻿@page
+@model AdminAndEnvironmentModel
+@{
+    ViewData["Title"] = "Health Status";
+}
+
+<div class="row">
+    <div class="col-md-1"></div>
+
+    <div class="col-md-10">
+        <h5>Health Status</h5>
+
+        <table class="table-auto w-full text-sm table">
+            <thead>
+                <tr class="bg-gray-100 text-left">
+                    <th class="p-2">Environment</th>
+                    <th class="p-2">URL</th>
+                    <th class="p-2">Status</th>
+                    <th class="p-2">Latency</th>
+                    <th class="p-2">Uptime %</th>
+                    <th class="p-2">Mode</th>
+                    <th class="p-2">Last Checked</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var env in Model.Environments)
+                {
+                    <tr>
+                        <td class="p-2 font-semibold">@env.Name</td>
+                        <td class="p-2">@env.Url</td>
+
+                        <td class="p-2">
+                            <span class="@Model.GetStatusClass(env.Status)">
+                                @env.Status
+                            </span>
+                        </td>
+
+                        <td class="p-2">@env.Latency</td>
+                        <td class="p-2">@(env.Uptime ?? "N/A")</td>
+                        <td class="p-2">@(env.Mode ?? "Unknown")</td>
+                        <td class="p-2">@env.LastChecked</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <br />
+    </div>
+
+    <div class="col-md-1"></div>
+</div>
+
+@section Scripts {
+    <script>
+        // Auto refresh every 30 seconds
+        setInterval(() => {
+            location.reload();
+        }, 30000);
+    </script>
+}
+
+<style>
+    .table-auto th, .table-auto td {
+        border-bottom: 1px solid #e5e7eb;
+    }
+</style>

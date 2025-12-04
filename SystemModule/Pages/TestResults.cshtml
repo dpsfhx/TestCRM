@@ -1,0 +1,145 @@
+﻿@page
+@model SystemModule.Pages.TestResultsModel
+
+@{
+    ViewData["Title"] = "Test Results";
+}
+
+<div>
+    <h4 class="mb-3">Test Results</h4>
+
+    <form method="post">
+        @Html.AntiForgeryToken()
+
+        <ul class="nav nav-pills mb-4" style="background-color:#efefef">
+
+            <li class="nav-item">
+                <button type="submit" name="ActiveTab" value="apiFunctional"
+                        class="nav-link @(Model.ActiveTab == "apiFunctional" ? "active" : "")">
+                    API Functional
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button type="submit" name="ActiveTab" value="apiPerformance"
+                        class="nav-link @(Model.ActiveTab == "apiPerformance" ? "active" : "")">
+                    API Performance
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button type="submit" name="ActiveTab" value="uiTests"
+                        class="nav-link @(Model.ActiveTab == "uiTests" ? "active" : "")">
+                    UI Tests
+                </button>
+            </li>
+
+        </ul>
+    </form>
+
+    <div style="min-height:500px;">
+
+        <!-- TAB CONTENT -->
+        @if (Model.ActiveTab == "apiFunctional")
+        {
+            <h5>API Functional Test Results</h5>
+            <table class="table table-bordered table-sm">
+                <thead>
+                    <tr>
+                        <th>Build ID</th>
+                        <th>Commit</th>
+                        <th>Branch</th>
+                        <th>Suite</th>
+                        <th>Test Case</th>
+                        <th>Status</th>
+                        <th>Duration</th>
+                        <th>Timestamp</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var test in Model.ApiFunctionalResults)
+                    {
+                        <tr>
+                            <td>@test.BuildId</td>
+                            <td>@test.Commit</td>
+                            <td>@test.Branch</td>
+                            <td>@test.Suite</td>
+                            <td>@test.Name</td>
+                            <td class="@(test.Status == "Fail" ? "text-danger" : "text-success")">@test.Status</td>
+                            <td>@test.Duration</td>
+                            <td>@test.Timestamp</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+
+        @if (Model.ActiveTab == "apiPerformance")
+        {
+            <h5>API Performance Test Results</h5>
+            <table class="table table-bordered table-sm">
+                <thead>
+                    <tr>
+                        <th>TPS</th>
+                        <th>Avg Response</th>
+                        <th>Max Response</th>
+                        <th>Error %</th>
+                        <th>Throughput</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var perf in Model.ApiPerformanceResults)
+                    {
+                        <tr>
+                            <td>@perf.Tps</td>
+                            <td>@perf.AvgResponse ms</td>
+                            <td>@perf.MaxResponse ms</td>
+                            <td>@perf.ErrorPercent %</td>
+                            <td>@perf.Throughput</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+
+        @if (Model.ActiveTab == "uiTests")
+        {
+            <h5>UI Test Results</h5>
+            <table class="table table-bordered table-sm">
+                <thead>
+                    <tr>
+                        <th>Scenario</th>
+                        <th>Step</th>
+                        <th>Browser</th>
+                        <th>Status</th>
+                        <th>Duration</th>
+                        <th>Screenshot</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var ui in Model.UiTestResults)
+                    {
+                        <tr>
+                            <td>@ui.Scenario</td>
+                            <td>@ui.Step</td>
+                            <td>@ui.Browser</td>
+                            <td class="@(ui.Status == "Fail" ? "text-danger" : "text-success")">@ui.Status</td>
+                            <td>@ui.Duration s</td>
+                            <td>
+                                @if (!string.IsNullOrWhiteSpace(ui.Screenshot))
+                                {
+                                    <a href="@ui.Screenshot" target="_blank">View</a>
+                                }
+                                else
+                                {
+                                    <span>-</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+    </div>
+</div>
+

@@ -1,0 +1,1321 @@
+﻿html{
+    /*background-color: #ffffff;*/
+    background-color: #D5E6F7;
+}
+
+body {
+    background: #D5E6F7 none repeat scroll 0 0;  
+    font-size: 13px;
+    font: Segoe UI;
+}
+
+#divBody{
+    background: #D5E6F7 none repeat scroll 0 0;    
+}
+
+#divBody.divOpportunityDetail, #divBody.divContactDetail, #divBody.divFHXDetail, #divBody.divProspectDetail, #divBody.divEmailDetail {
+    background: #FFFFFF none repeat scroll 0 0;  
+}
+
+#ui-datepicker-div, .ui-datepicker{
+    z-index: 1100 !important;
+}
+
+.table-borderless tbody tr td,
+.table-borderless tbody tr th,
+.table-borderless thead tr th,
+.table-borderless thead tr td,
+.table-borderless tfoot tr th,
+.table-borderless tfoot tr td, 
+.table-borderless tr th,
+.table-borderless tr td{
+    border: none !important;
+}
+
+.table-borderless .table tbody tr td,
+.table-borderless .table tbody tr th,
+.table-borderless .table thead tr th,
+.table-borderless .table thead tr td,
+.table-borderless .table tfoot tr th,
+.table-borderless .table tfoot tr td,
+.table-borderless .table tr th,
+.table-borderless .table tr td {
+    border-top: 1px solid #ddd !important;
+}
+
+body, .form-control, .btn{
+    font-size: 13px;
+}
+
+.form-control, .bootstrap-select .btn {
+    padding: 7px 12px;
+}
+
+/* Fonts */
+
+.has-error .form-control, th.has-error, td.has-error, span.has-error, span.error, .has-error label, .has-error span {
+    color: #a94442;
+}
+
+.redColor {
+    color: #a94442;
+}
+
+.blueColor {
+    color: #0066CC;
+}
+
+#btnhighlight:hover, #btnselectall:hover, #btndeselectall:hover, #btnnewload:hover, .btn-sidebar:hover,
+#btnhighlight:focus, #btnselectall:focus, #btndeselectall:focus, #btnnewload:focus, .btn-sidebar:focus {
+    color: #000000;
+}
+
+.capitalize, .Capitalize {
+    text-transform: capitalize;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.small-font-12{
+    font-size: 12px;
+}
+
+.normal-font-weight{
+    font-weight: normal;
+}
+
+.normal-font-weight-imp {
+    font-weight: normal !important;
+}
+
+.customer-characteristics {
+    font-weight: normal;
+    font-size: 13px;
+    padding-right: 0px;
+    margin-right: 0px;
+}
+
+.light-blue-color {
+    color: #337ab7;
+}
+
+/* Fonts */
+
+/* Labels */
+
+/* Labels */
+
+/*Copy Table*/
+#divCopyContentModal #divCopyText table {
+    border-collapse: separate;
+    border-spacing: 3px;
+    /*margin: 0 auto;*/
+}
+
+#divCopyContentModal #divCopyText th, #divCopyContentModal #divCopyText td {
+    padding: 3px;
+}
+
+#divCopyContentModal #divCopyText th.valign-center, #divCopyContentModal #divCopyText td.valign-center {
+    vertical-align: central;
+}
+
+#divCopyContentModal #divCopyText th.center, #divCopyContentModal #divCopyText td.center {
+    text-align: center;
+}
+/*Copy Table*/
+
+/*Login / Logout*/
+.divLogin {
+    height: 100%;
+    width: 100%;
+    display: table;
+}
+
+.divLogin .wrapper {    
+	margin-top: 120px;
+	margin-bottom: 120px;
+}
+
+.divLogin .image-cropper {
+	width: 220px;
+	height: 180px;
+	/* position: relative; */
+	overflow: hidden;
+	border-radius: 50%;
+	text-align: center;
+	margin: 0 auto;
+	background-color: white;
+	margin-bottom: 10px;
+}
+
+.divLogin #imgLogo {
+	/* margin: 0 auto; */
+	/* display: block; */
+	width: 190px;
+	margin: 0 auto;
+	/* vertical-align: middle; */
+	margin-top: 50px;
+}
+
+
+
+.divLogin .form-signin {
+  max-width: 420px;
+  padding: 30px 38px 66px;
+  margin: 0 auto;
+  background-color: #eee;
+  border: 3px rgba(0,0,0,0.1);  
+  }
+
+.divLogin .logo-signin{
+    max-width: 420px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 10px;
+}
+
+.divLogin .form-signin-heading {
+  text-align:center;
+  margin-bottom: 30px;
+}
+
+.divLogin .whiteColor{
+  height: 3px;
+  border-top: 0;
+  background: #c4e17f;
+  border-radius: 5px;
+  background-color: #ffffff;
+  margin-top: 3px;
+  margin-bottom: 3px;
+}
+
+/*.divLogin .form-control {
+  position: relative;
+  font-size: 16px;
+  height: auto;
+  padding: 10px;  
+}*/
+
+/*.divLogin input[type="text"] {
+  margin-bottom: 5px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.divLogin input[type="password"] {
+  margin-bottom: 20px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}*/
+
+/*.divLogin .colorgraph {
+  height: 7px;
+  border-top: 0;
+  background: #c4e17f;
+  border-radius: 5px;
+  background-image: -webkit-linear-gradient(left, #c4e17f, #c4e17f 12.5%, #f7fdca 12.5%, #f7fdca 25%, #fecf71 25%, #fecf71 37.5%, #f0776c 37.5%, #f0776c 50%, #db9dbe 50%, #db9dbe 62.5%, #c49cde 62.5%, #c49cde 75%, #669ae1 75%, #669ae1 87.5%, #62c2e4 87.5%, #62c2e4);
+  background-image: -moz-linear-gradient(left, #c4e17f, #c4e17f 12.5%, #f7fdca 12.5%, #f7fdca 25%, #fecf71 25%, #fecf71 37.5%, #f0776c 37.5%, #f0776c 50%, #db9dbe 50%, #db9dbe 62.5%, #c49cde 62.5%, #c49cde 75%, #669ae1 75%, #669ae1 87.5%, #62c2e4 87.5%, #62c2e4);
+  background-image: -o-linear-gradient(left, #c4e17f, #c4e17f 12.5%, #f7fdca 12.5%, #f7fdca 25%, #fecf71 25%, #fecf71 37.5%, #f0776c 37.5%, #f0776c 50%, #db9dbe 50%, #db9dbe 62.5%, #c49cde 62.5%, #c49cde 75%, #669ae1 75%, #669ae1 87.5%, #62c2e4 87.5%, #62c2e4);
+  background-image: linear-gradient(to right, #c4e17f, #c4e17f 12.5%, #f7fdca 12.5%, #f7fdca 25%, #fecf71 25%, #fecf71 37.5%, #f0776c 37.5%, #f0776c 50%, #db9dbe 50%, #db9dbe 62.5%, #c49cde 62.5%, #c49cde 75%, #669ae1 75%, #669ae1 87.5%, #62c2e4 87.5%, #62c2e4);
+}*/
+
+
+#divLogout, #divTeamMemberButton{
+    padding-top: 5px;
+    padding-right: 10px;
+}
+
+#divTeamMemberButton .dropdown-menu{
+    min-width: 190px;
+}
+/*Login / Logout*/
+
+
+
+/* Sub Menu */
+.dropdown-submenu{position:relative;}
+.dropdown-submenu>.dropdown-menu{top:0;left:100%;margin-top:-6px;margin-left:-1px;-webkit-border-radius:0 6px 6px 6px;-moz-border-radius:0 6px 6px 6px;border-radius:0 6px 6px 6px;}
+.dropdown-submenu:hover>.dropdown-menu{display:block;}
+.dropdown-submenu>a:after{display:block;content:" ";float:right;width:0;height:0;border-color:transparent;border-style:solid;border-width:5px 0 5px 5px;border-left-color:#cccccc;margin-top:5px;margin-right:-10px;}
+.dropdown-submenu:hover>a:after{border-left-color:#ffffff;}
+.dropdown-submenu.pull-left{float:none;}.dropdown-submenu.pull-left>.dropdown-menu{left:-100%;margin-left:10px;-webkit-border-radius:6px 0 6px 6px;-moz-border-radius:6px 0 6px 6px;border-radius:6px 0 6px 6px;}
+/* Sub menu */
+
+/*AutoComplete Search*/
+.ui-autocomplete{
+    z-index: 1050;
+}
+
+/*Center Notification Style*/
+
+.notificationWait, .notificationSuccess, .notificationError {
+	display: none;
+}
+.PleaseWait {
+	z-index: 2000;
+	padding: 6px;
+	/*padding-left:40px;*/
+	background: #ffffff url("../../img/ajax-loader.gif") no-repeat center 30%;
+	width: 440px;
+	height: 180px;
+	-webkit-border-radius: 10px;
+	-moz-border-radius: 10px;
+	border: 4px solid #7392bd;
+	font-weight: bold;
+	border-radius: 5%;
+	/* box-shadow: 10px 10px 5px #888888;  */
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3), 0 0 40px rgba(0, 0, 0, 0.1) inset;
+	text-align: center;
+	color: #3a87ad;
+}
+.PleaseWait .notificationWait {
+	display: block;
+}
+.SuccessWait {
+	z-index: 2000;
+	padding: 6px;
+	background: #ffffff url("../../img/ico/success-icon.png") no-repeat center 30%;
+	width: 440px;
+	height: 180px;
+	-webkit-border-radius: 10px;
+	-moz-border-radius: 10px;
+	border: 4px solid #468847;
+	font-weight: bold;
+	border-radius: 5%;
+	/* box-shadow: 10px 10px 5px #888888;  */
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3), 0 0 40px rgba(0, 0, 0, 0.1) inset;
+	text-align: center;
+	color: #468847;
+}
+.SuccessWait .notificationSuccess {
+	display: block;
+}
+.ErrorWait {
+	z-index: 2000;
+	padding: 6px;
+	background: #ffffff url("../../img/ico/error-icon.png") no-repeat center 30%;
+	width: 440px;
+	height: 180px;
+	-webkit-border-radius: 10px;
+	-moz-border-radius: 10px;
+	border: 4px solid #b94a48;
+	font-weight: bold;
+	border-radius: 5%;
+	/* box-shadow: 10px 10px 5px #888888;  */
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3), 0 0 40px rgba(0, 0, 0, 0.1) inset;
+	text-align: center;
+	color: #b94a48;
+}
+.ErrorWait .notificationError {
+	display: block;
+}
+.notificationMessage {
+	color: #333333;
+	font-size: 12px;
+	font-weight: normal;
+	padding-top: 17%;
+}
+.blurBackground {
+	/* background: #000; 
+    
+    */
+	opacity: 0.5;
+	filter: alpha(opacity = 50);
+	/* fallback */ 
+	background-color: #2F2727;
+	background-position: center center;
+	background-repeat: no-repeat;
+	/* Safari 4-5, Chrome 1-9 */ /* Can't specify a percentage size? Laaaaaame. */ 
+	background: -webkit-gradient(radial, center center, 0, center center, 460, from(#1a82f7), to(#2F2727));
+	/* Safari 5.1+, Chrome 10+ */ 
+	background: -webkit-radial-gradient(circle, #1a82f7, #2F2727);
+	/* Firefox 3.6+ */ 
+	background: -moz-radial-gradient(circle, #1a82f7, #2F2727);
+	/* IE 10 */ 
+	background: -ms-radial-gradient(circle, #1a82f7, #2F2727);
+}
+/*Center Notification Style*/
+
+
+/*Boostrap Select*/
+.bootstrap-select button.selectpicker {
+    height: 34px;
+}
+.bootstrap-select ul.selectpicker li:first-child a{
+    height: 20px;
+}
+
+.bootstrap-select.btn-group:not(.input-group-btn), .bootstrap-select.btn-group[class*="span"]{
+    margin-bottom: 0px;
+}
+/*Boostrap Select*/
+
+/*Images*/
+.img-responsive.third-party-icon {
+    margin: 0 auto;
+}
+/*Images*/
+
+/*Sidebar*/
+.sidebar {
+    background-color: #D5E6F7;
+    /*border: 1px solid #eee;*/
+    bottom: 0;
+    display: block;
+    left: 0;
+    top: 51px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: 20px;
+    position: fixed;
+    z-index: 1000;
+    /*transform: translateY(50%);*/
+}
+
+.sidebar.error{
+    top: 120px;
+}
+
+.sidebar .form-horizontal .control-label{
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 3px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.sidebar .form-horizontal .form-group{
+    margin-bottom: 5px;
+}
+
+.sidebar .form-horizontal .col-sm-8{
+    padding-right: 0px;
+}
+
+.sidebar select.form-control, .sidebar input.form-control{
+    height: 25px;
+    padding: 0px;
+    font-size: 12px;
+}
+
+/*Selectpicker*/
+    .sidebar .bootstrap-select, .sidebar .bootstrap-select button.selectpicker, .sidebar .bootstrap-select button {
+        height: 25px;
+        font-size: 12px;
+        padding: 0px;
+    }
+.bootstrap-select.btn-group .btn .filter-option{
+    padding-left: 3px;
+    color: #555
+}
+.sidebar .bootstrap-select.open .dropdown-menu{
+    font-size: 12px;  
+    margin-left: -15px;
+}
+
+
+
+
+#btnhighlight, #btnselectall, #btndeselectall, #btnnewload, .btn-sidebar {
+  background: rgba(0, 0, 0, 0) linear-gradient(to bottom, #e7f3ff 0%, #b5d7ff 50%, #b5d7ff 100%, #bddbff 100%) repeat scroll 0 0;
+  border: 1px solid #7392bd;
+  border-radius: 3px;
+  color: #10418c;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: 12px;
+  height: 25px;
+  margin-bottom: 10px;
+  padding: 0 20px;
+  min-width: 130px;
+}
+
+/*Sidebar*/
+
+/*Main Tabs*/
+.divMainTabs{
+    background: #fff none repeat scroll 0 0;
+    font-size: 16px;
+    height: 50px;
+    
+}
+
+/*    .divMainTabs .nav-tabs > li {
+        float: left;
+        margin-bottom: -1px;
+    }
+
+        .divMainTabs .nav-tabs > li > a {
+            background: #D8E4F1 none repeat scroll 0 0;
+            border: 1px solid transparent;
+            border-radius: 15px 35px 0 0;
+            color: #999;
+            font-weight: bold;
+            left: 0;
+            line-height: 0.85;
+            margin-left: 0;
+            margin-right: -10px;
+            margin-top: 13px;
+            padding: 10px 30px;
+            top: 0;
+            z-index: 0;
+        }
+
+            .divMainTabs .nav-tabs > li > a.active, .divMainTabs .nav-tabs > li > a.active:hover, .divMainTabs .nav-tabs > li > a.active:focus {
+                background-color: #abc2db;
+                border-bottom-color: transparent;
+                border-radius: 2px;
+                color: #fff;
+                cursor: default;
+            }
+
+                .divMainTabs .nav-tabs > li > a.active, .divMainTabs .nav-tabs > li > a.active:hover, .divMainTabs .nav-tabs > li > a.active:focus {
+                    background-color: #abc2db;
+                    border-bottom-color: transparent;
+                    border-radius: 2px;
+                    color: #fff;
+                    cursor: default;
+                }
+
+                    .divMainTabs .nav-tabs > li > a.active, .divMainTabs .nav-tabs > li > a.active:hover, .divMainTabs .nav-tabs > li > a.active:focus {
+                        -moz-border-bottom-colors: none;
+                        -moz-border-left-colors: none;
+                        -moz-border-right-colors: none;
+                        -moz-border-top-colors: none;
+                        background: #F9F9F9 none repeat scroll 0 0;
+                        border-bottom: medium none !important;
+                        border-image: none;
+                        border-left: 1px solid #D8E4F1;
+                        border-radius: 15px 35px 0 0;
+                        border-right: 1px solid #D8E4F1;
+                        border-top: 1px solid #D8E4F1;
+                        color: #000;
+                        font-weight: bold;
+                        left: 0;
+                        line-height: 0.85;
+                        margin-left: 0;
+                        margin-right: -10px;
+                        margin-top: 6px;
+                        padding: 15px 30px;
+                        top: 0;
+                        z-index: 1;
+                    }*/
+
+.divMainTabs .panel-tabs > li {
+    float: left;
+    margin-bottom: -1px;
+}
+
+.divMainTabs .panel-tabs > li > a {
+  background: #D8E4F1 none repeat scroll 0 0;
+  border: 1px solid transparent;
+  border-radius: 15px 35px 0 0;
+  color: #999;
+  font-weight: bold;
+  left: 0;
+  line-height: 0.85;
+  margin-left: 0;
+  margin-right: -10px;
+  margin-top: 13px;
+  padding: 10px 30px;
+  top: 0;
+  z-index: 0;
+}
+
+.divMainTabs .panel-tabs > li.active > a,.divMainTabs  .panel-tabs > li.active > a:hover,.divMainTabs  .panel-tabs > li.active > a:focus {
+  background-color: #abc2db;
+  border-bottom-color: transparent;
+  border-radius: 2px;
+  color: #fff;
+  cursor: default;
+}
+
+.divMainTabs .panel-tabs > li.active > a, .divMainTabs  .panel-tabs > li.active > a:hover, .divMainTabs  .panel-tabs > li.active > a:focus {
+  background-color: #abc2db;
+  border-bottom-color: transparent;
+  border-radius: 2px;
+  color: #fff;
+  cursor: default;
+}
+
+.divMainTabs .panel-tabs > li.active > a, .divMainTabs .panel-tabs > li.active > a:hover, .divMainTabs .panel-tabs > li.active > a:focus {
+  -moz-border-bottom-colors: none;
+  -moz-border-left-colors: none;
+  -moz-border-right-colors: none;
+  -moz-border-top-colors: none;
+  background: #F9F9F9 none repeat scroll 0 0;
+  border-bottom: medium none !important;
+  border-image: none;
+  border-left: 1px solid #D8E4F1;
+  border-radius: 15px 35px 0 0;
+  border-right: 1px solid #D8E4F1;
+  border-top: 1px solid #D8E4F1;
+  color: #000;
+  font-weight: bold;
+  left: 0;
+  line-height: 0.85;
+  margin-left: 0;
+  margin-right: -10px;
+  margin-top: 6px;
+  padding: 15px 30px;
+  top: 0;
+  z-index: 1;
+}
+
+
+#divDetailPanel .panel-primary {
+    border:none;
+}
+
+#divDetailPanel .form-group{
+    margin-bottom: 5px;
+}
+
+/*#divDetailPanel select.form-control, #divDetailPanel input.form-control, #divDetailPanel .input-group input, #divDetailPanel input[class*="span"], #divDetailPanel select[class*="span"]{
+    font-size: 12px !important;
+    height: 25px !important;
+    min-height: 25px !important;
+    padding: 0 0 0 6px;
+}*/
+
+#divDetailPanel .panel-primary > .panel-heading { 
+    height: 81px;
+    background: #fff none repeat scroll 0% 0%;
+    font-family: Arial;
+    font-size: 16px;
+    border: none;
+    padding: 0px;
+}
+
+#divDetailPanel .panel-body {
+    background-color:#d5e6f7;
+    border: 1px solid #D0CDCE;
+    margin-top: auto;
+}
+/*Main Tabs*/
+
+/*Notes*/
+#divDetailPanel .panel-body .NotesWell .panel-body, .NotesWell .panel-body{
+    background-color: transparent;
+    border: none;
+}
+/*Notes*/
+
+/*Remove anchor link*/
+#divDetailPanel a.removeIcon {
+    float: right;
+    margin-right: -14px;
+    margin-top: -24px;
+}
+/*Remove anchor link*/
+
+
+.divSearchAndPageRow{
+    padding: 2px 0px;
+    background-color: #F5F5F5;
+    border: 1px solid #D5E6F7;
+}
+
+/*Paginations*/
+.main .divpageNavigation .pagination{
+    margin: 0px;
+}
+/*Paginations*/
+
+/*Pager*/
+.main .divSearchAndPageRow div.myPager input {
+  border: 1px solid #330000;
+  border-radius: 4px;
+  font-size: 15px;
+  height: 30px;
+  margin: 0 7px;
+  text-align: center;
+  width: 170px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.075) inset;
+  color: #555;
+  transition: border-color 0.15s ease-in-out 0s, box-shadow 0.15s ease-in-out 0s;
+}
+
+
+/*Pager*/
+
+/*Page Go Area*/
+.main .divSearchAndPageRow .divPageGoArea{
+    margin-left: 10px;
+    
+}
+.main .divSearchAndPageRow .divPageGoArea .form-control{
+    width: 30px;
+}
+/*Page Go Area*/
+
+/*Data List / Table */
+.divDataList{
+    background-color: #ffffff;
+}
+
+.divDataList .bootstrap-table .fixed-table-container .fixed-table-body table{
+    min-width: 2300px
+}
+.divOpportunityModule .divDataList .bootstrap-table .fixed-table-container .fixed-table-body #table, .divOpportunityModule .divDataList .bootstrap-table .fixed-table-container .fixed-table-body #tblOpportunity{
+    min-width: 5800px
+}
+
+.divContactModule .divDataList .bootstrap-table .fixed-table-container .fixed-table-body #table, .divContactModule .divDataList .bootstrap-table .fixed-table-container .fixed-table-body #tblContact{
+    min-width: 5500px
+}
+
+.divFHXModule .divDataList .bootstrap-table .fixed-table-container .fixed-table-body #table, .divFHXModule .divDataList .bootstrap-table .fixed-table-container .fixed-table-body #tblFHX{
+    min-width: 5500px
+}
+
+.divProspectModule .divDataList .bootstrap-table .fixed-table-container .fixed-table-body #table, .divProspectModule .divDataList .bootstrap-table .fixed-table-container .fixed-table-body #tblProspect {
+    min-width: 6500px
+}
+
+.divDataList .bootstrap-table .fixed-table-container .fixed-table-body #tblActivity {
+    min-width: 2000px;
+}
+
+.divDataList .bootstrap-table .fixed-table-container .fixed-table-body #tblEmail {
+    min-width: 1000px;
+}
+
+.divDataList .bootstrap-table .fixed-table-container .fixed-table-header .table-hover th:hover{
+    cursor: pointer;
+}
+
+.divDataList .bootstrap-table .fixed-table-container .fixed-table-body table td {    
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+}
+
+#divFixedNumber{
+    padding-top: 10px;
+}
+
+.divDataList .bootstrap-table .keep-open .dropdown-menu{
+    min-width: 200px;
+}
+
+.divFHXDetail .tdAnnualSummaryLabels{
+    width: 230px;
+}
+/*Data List / Table */
+
+
+/*Detail Page*/
+#divDetailTopMenu{
+    padding-top: 3px;
+    padding-bottom: 3px;
+
+}
+
+/*#divDetailTopMenu input[type=text]{
+    width: 80%;
+}*/
+
+#divDetailTopMenu .HeaderClientFullName{
+    width: 300px;
+}
+
+#divDetailTopMenu .HeaderAdvisorName{
+    width: 185px;
+}
+
+
+
+
+
+.compressedTable .table > tbody > tr > td, 
+.compressedTable .table > tbody > tr > th, 
+.compressedTable .table > tfoot > tr > td, 
+.compressedTable .table > tfoot > tr > th, 
+.compressedTable .table > thead > tr > td, 
+.compressedTable .table > thead > tr > th{
+    border-top: 0 none;
+    padding: 2px;
+    vertical-align: middle;
+    padding-left: 15px;
+}
+
+
+.form-inline .form-control.postCodeInput{
+    width: 85px !important
+}
+
+.form-inline .form-control.cityInput{
+    width: 135px !important
+}
+
+label.checkbox-inline label{
+    cursor: pointer;
+}
+
+#divDetailPanel .h4, #divDetailPanel h4{
+    color: #0066CC;
+    font-weight: bold;
+}
+
+#divDetailPanel .h5, #divDetailPanel h5 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #0066CC;
+}
+
+#divDetailPanel .mainStage, #divDetailPanel a.mainStage {
+    color: #0066CC;
+    font-size: 18px;
+    font-weight: normal;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#divDetailPanel .partialData, #divDetailPanel a.partialData {
+    color: #ffbf00 !important;
+    font-size: 18px;
+    font-weight: normal;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#divDetailPanel .validData, #divDetailPanel a.validData {
+    color: #008000 !important;
+    font-size: 18px;
+    font-weight: normal;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#divDetailPanel label.control-label.leftAlign{
+    text-align: left;
+}
+
+.subStage {
+    color: #0066CC;
+    font-weight: normal;
+}
+
+
+/*Detail Page*/
+/*Prospect Module Specialization*/
+.form-horizontal label.labelBusiness {
+    padding-top: 30px;
+}
+
+.divProspectDetail #divDetailPanel .divInfoCollect{
+    font-size: 13px;
+}
+
+.divProspectDetail .zeroPadding{
+    padding-left: 0px;
+}
+
+.divProspectDetail .lblEmail {
+    max-width: 133px;
+}
+
+.divProspectDetail .divClientDetail .form-horizontal .control-label{
+    text-align: left;
+}
+/*Prospect Module Specialization*/
+
+
+/*Note Modal*/
+#divNote .modal-body{
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.NotesWell {
+  height: 200px;
+  overflow-y: scroll;
+}
+/*Note Modal*/
+
+.openEndedSearchTextbox{
+    min-width: 250px;
+}
+
+
+/*FHX Module Specialization*/
+.divFHXDetail select.form-control{
+    padding-left: 1px;
+}
+
+.divFHXDetail .tdDateData{
+    width: 115px;
+}
+
+.divFHXDetail .DateData{
+    width: 115px;
+}
+
+.divFHXDetail .tdAmountData,  .divFHXDetail .AmountData{
+    width: 120px;
+}
+
+.divFHXDetail .tdAmountData2, .divFHXDetail .AmountData2 {
+    width: 90px;
+}
+
+.divFHXDetail .tdAnnuallyData {
+    width: 105px;
+}
+
+.divFHXDetail .tdIncDecData {
+    width: 105px;
+}
+
+.divFHXDetail .tdTaxNonTaxRadioData {
+    width: 120px;
+}
+
+.divFHXDetail .tdViewPages{
+    width: 135px;
+}
+.divFHXDetail .InterestSaved,  .divFHXDetail .RemMtgAfterLastYear{
+    width: 100px;
+}
+.divFHXDetail .YearsSaved{
+    width: 45px;
+}
+
+.divFHXDetail .tdRightSpace{
+    margin-right: 10px;
+}
+
+.divFHXDetail .col-md-12.zeroPadding{
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.divFHXDetail .col-md-12.lessPadding{
+    padding-left: 9px;
+    padding-right: 9px;
+}
+
+.divFHXDetail .input-group-addon{
+    padding: 6px 8px;
+}
+
+.divFHXDetail .table .table{
+    background-color: transparent !important;
+}
+
+.divFHXDetail .fhxreportsplanupdate .well, .divFHXDetail .fhxreportsbuttons .well, .divFHXDetail .fhxreportsviewpages .well
+{
+    padding: 5px;
+    background-color: transparent;
+    margin-bottom: 10px;
+}
+
+.divFHXDetail .fhxreportsbuttons {
+    width: 255px;
+}
+
+.divFHXDetail .fhxreportsbuttons .reportsbuttonstooltip{
+    float: right;
+    margin-right: 10px;
+    margin-top: 8px;
+}
+
+.divFHXDetail .DisplayResultButton{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+/*.divFHXDetail .fhxreportsplanupdate{
+    width: 306px;
+}
+
+
+
+.divFHXDetail .fhxreportsviewpages{
+    width: 340px;
+}*/
+
+.divFHXDetail .UnusableArea{
+    pointer-events: none;
+}
+
+.divFHXDetail #divModalReviewMortgageAnalysis .modal-dialog{
+    min-width: 980px;
+}
+
+.divFHXDetail #divModalReviewMortgageAnalysis .modal-dialog .modal-body{
+    padding: 1px;
+}
+
+#divFutureIEVariableExpensesTab .ExpenseFutureIEVarExpExpense, #divFutureIEVariableExpensesTab .ExpenseFutureIEVarIncIncome{
+    min-width: 300px;
+}
+
+#divFutureIEVariableExpensesTab .ExpenseFutureIEVarExpMonthlyAmount, #divFutureIEVariableExpensesTab .ExpenseFutureIEVarIncMonthlyAmount{
+    min-width: 200px;
+}
+
+#divFutureIEVariableExpensesTab .ExpenseFutureIEVarExpStartDate, #divFutureIEVariableExpensesTab .ExpenseFutureIEVarExpStopDate,
+#divFutureIEVariableExpensesTab .ExpenseFutureIEVarIncStartDate, #divFutureIEVariableExpensesTab .ExpenseFutureIEVarIncStopDate{
+    min-width: 180px;
+}
+
+
+#divFutureIEFixedExpensesTab .ExpenseFutureIEFixExpExpense, #divFutureIEFixedExpensesTab .ExpenseFutureIEFixIncIncome{
+    min-width: 300px;
+}
+
+#divFutureIEFixedExpensesTab .ExpenseFutureIEFixExpAmount, #divFutureIEFixedExpensesTab .ExpenseFutureIEFixExpDueDate,
+#divFutureIEFixedExpensesTab .ExpenseFutureIEFixIncAmount, #divFutureIEFixedExpensesTab .ExpenseFutureIEFixIncDueDate
+ {
+    min-width: 200px;
+}
+
+.divFHXDetail #divGeneralExpensesTab table th.thGeneraExpenselabel{
+    min-width: 200px;
+}
+.divFHXDetail #divGeneralExpensesTab table td.thGeneraExpenseInput{
+    min-width: 200px;
+}
+
+/*FHX Module Specialization*/
+/*Report Filters*/
+.filters {
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.filters .filtersContent {
+    background-color: #D5E6F7;
+    float: left
+}
+
+/*Report Filters*/
+
+/*Reports*/
+/*.divReportsName .active{
+    background-color: #D5E6F7;
+}*/
+
+.divReportsName a.list-group-item{
+    font-weight: bold;
+} 
+
+.divReportsName li.list-group-item{
+    font-weight: bold;    
+    cursor: pointer;
+}
+/*Reports*/
+
+
+/*File Import / Drag */
+.filedrag {
+    border: 2px dashed #AAA;
+    border-radius: 7px;
+    cursor: default;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.filedrag .drag-label {
+    font-weight: bold;
+    text-align: center;
+    display: block;
+    color: #AAA;
+    margin-top: 10px;
+    margin-bottom: -10px;
+}
+
+.filedrag.hover {
+    border-color: #F00;
+    border-style: solid;
+    box-shadow: inset 0 3px 4px #888;
+}
+
+.filedrag.hover .drag-label {
+    color: #F00;
+}
+
+.custom-file-input-wrapper {
+    position: relative;
+}
+
+.custom-file-input-wrapper .custom-file-input-button {
+    position: relative;
+    overflow: hidden;
+}
+
+.custom-file-input-wrapper .custom-file-input-button * {
+    cursor: pointer;
+}
+
+.custom-file-input-wrapper .custom-file-input-button input[type="file"] {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    cursor: pointer;
+    opacity: 0;
+}
+/*File Import / Drag*/
+
+.dont-break-out {
+
+  /* These are technically the same, but use both */
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+
+  -ms-word-break: break-word;
+  /* This is the dangerous one in WebKit, as it breaks things wherever */
+  word-break: break-word;
+  /* Instead use this non-standard one: */
+  word-break: break-word;
+
+  /* Adds a hyphen where the word breaks, if supported (No Blink) */
+  -ms-hyphens: auto;
+  -moz-hyphens: auto;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+
+}
+
+.dont-break-out2{
+    display: block;
+    word-break: break-all;
+}
+
+
+/* form Changes */
+.form-horizontal.leftAlign .control-label{
+    text-align: left;
+}
+
+.nopadding {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.nopaddingleft {
+    padding-left: 0px !important;
+    margin-left: 0px !important;
+}
+
+.nopaddingright {
+    padding-right: 0px !important;
+    margin-right: 0px !important;
+}
+
+.templateText {
+    color: #0066CC;
+}
+
+.checkBoxTitle {
+    display: inline-block;
+    max-width: 100%;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+/* form Changes */
+
+
+
+
+/*
+@media (min-width: 800px) and (max-width: 1400px) {
+    body, .form-control, .btn{
+        font-size: 11px;
+        font-weight: normal;
+    }
+
+    .container-fluid{
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .col-lg-1, .col-lg-10, .col-lg-11, .col-lg-12, .col-lg-2, .col-lg-3, .col-lg-4, .col-lg-5, .col-lg-6, .col-lg-7, .col-lg-8, .col-lg-9, .col-md-1, .col-md-10, .col-md-11, .col-md-12, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-sm-1, .col-sm-10, .col-sm-11, .col-sm-12, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, .col-xs-1, .col-xs-10, .col-xs-11, .col-xs-12, .col-xs-2, .col-xs-3, .col-xs-4, .col-xs-5, .col-xs-6, .col-xs-7, .col-xs-8, .col-xs-9{
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+
+    .well{
+        padding: 5px;
+        margin-bottom: 2px;
+    }
+
+    .form-control{
+        height: 26px;
+        font-weight: normal;
+    }
+
+    .form-horizontal .control-label{
+        font-weight: normal !important;
+    }
+
+    td, th{
+        font-weight: normal;
+    }
+
+    .panel-body{
+        padding: 5px 15px;
+    }
+
+    
+
+    .input-group-addon{
+        padding: 4px 10px;
+        font-size: 11px;
+    }
+
+    .divLogin .logo-signin{
+        max-width: 300px;
+    }
+
+    .divLogin .form-signin{
+        max-width: 300px;
+        padding: 16px 0px 15px;
+    }
+
+    .btn-group-lg>.btn, .btn-lg{
+        padding: 8px 14px;
+    }
+
+    .divMainTabs{
+        height: 47px;
+        font-size: 13px;
+    }
+
+    .divMainTabs .panel-tabs > li > a{
+        margin-top: 15px;
+    }
+
+    .sidebar{
+        padding: 0px 20px 15px 15px;
+        overflow:hidden;
+        border: 0px;
+    }
+
+    .h4, h4{
+        font-size: 16px;
+    }
+
+    .h4, .h5, .h6, h4, h5, h6{
+        margin-top: 6px;
+        margin-bottom: 3px;
+    }
+
+    
+
+    .sidebar .form-horizontal .control-label{
+        font-size: 10px;
+        padding-top: 6px;
+    }
+
+    .sidebar select.form-control, .sidebar input.form-control{
+        font-size: 10px;
+        height: 24px;
+    }
+
+    .sidebar .form-horizontal .form-group{
+        margin-bottom: 3px;
+    }
+
+    #btnhighlight, #btnselectall, #btndeselectall, #btnnewload, .btn-sidebar{
+        margin-bottom: 3px;
+    }
+
+    #divDetailPanel .panel-body{
+        margin-top: 17px;
+    }
+
+    input[type=checkbox], input[type=radio]{
+        margin: 2px 0 0;
+    }
+
+    #divDetailTopMenu .HeaderClientFullName{
+        width: 250px;
+    }
+
+    .zeroPadding{
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    #divFHXContact th{
+        font-weight: normal;
+    }
+
+    #divFHXContact .form-horizontal .control-label{
+        font-weight: normal;
+    }
+
+    #divFHXContact .form-horizontal label.control-label{
+        font-weight: normal;
+    }
+
+    #divDetailTopMenu .HeaderAdvisorName{
+        width: 150px;
+    }
+
+    .divFHXDetail .InterestSaved, .divFHXDetail .RemMtgAfterLastYear{
+        width: 80px;
+    }
+
+    .divFHXDetail .fhxreportsbuttons{
+        width: 200px;
+    }
+
+    .divFHXDetail .panel-body{
+        padding: 5px 0px;
+    }
+
+    .divFHXDetail .tdAmountData, .divFHXDetail .AmountData{
+        width: 106px;
+    }
+
+    .divFHXDetail #divGeneralExpensesTab table th{
+        min-width: 126px;
+    }
+
+    #divFutureIEVariableExpensesTab .ExpenseFutureIEVarExpMonthlyAmount, #divFutureIEVariableExpensesTab .ExpenseFutureIEVarIncMonthlyAmount{
+        min-width: 120px;
+    }
+
+    #divFutureIEVariableExpensesTab .ExpenseFutureIEVarExpStartDate, #divFutureIEVariableExpensesTab .ExpenseFutureIEVarExpStopDate, #divFutureIEVariableExpensesTab .ExpenseFutureIEVarIncStartDate, #divFutureIEVariableExpensesTab .ExpenseFutureIEVarIncStopDate{
+        min-width: 120px;
+    }
+}
+
+*/
+.task-popup-body {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.42857143;
+}
+
+.custom-tooltip-class .tooltip-inner {
+    max-width: 600px !important;
+    text-align: left;
+}
+.Deposit-tooltip-class .tooltip-inner {
+    max-width: 430px !important;
+    text-align: left;
+}
+.custom-taskDuetooltip-class .tooltip-inner {
+    max-width: 350px !important;
+    text-align: left;
+}
+
+.task-description-textbox {
+    background-color: #efefef;
+    height: 74px;
+    overflow: auto;
+    padding: 10px;
+    margin-bottom: 2px;
+}
+

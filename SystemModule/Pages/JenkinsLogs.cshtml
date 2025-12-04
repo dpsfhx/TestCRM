@@ -1,0 +1,61 @@
+﻿@page
+@model SystemModule.Pages.JenkinsLogsModel
+
+@{
+    ViewData["Title"] = "Jenkins Logs";
+}
+
+<div>
+    <h2 class="text-xl font-bold mb-3">Jenkins Logs</h2>
+
+    <div class="row">
+        <div class="col-md-8">
+            <!-- FORM 1: Refresh + Environment change -->
+            <form method="post" asp-page-handler="Refresh">
+                @Html.AntiForgeryToken()
+
+                <div class="d-flex justify-content-between align-items-center mb-3">
+
+                    <div>
+                        <label class="me-2 fw-semibold">Environment:</label>
+
+                        <select asp-for="SelectedEnv"
+                                class="form-select d-inline-block w-auto"
+                                onchange="this.form.submit()">
+                            <option value="FHX-CRM">FHX-CRM</option>
+                            <option value="CRM-LoanApp">CRM-LoanApp</option>
+                            <option value="FHX-Main-Website">FHX-Main-Website</option>
+                            <option value="FHX-MAP">FHX-MAP</option>
+                            <option value="FHX-Service-App">FHX-Service-App</option>
+                        </select>
+                    </div>
+
+                </div>
+            </form>
+        </div>
+        <div class="col-md-4">
+            <!-- FORM 2: Download -->
+            <form method="post" asp-page-handler="Download">
+                @Html.AntiForgeryToken()
+
+                <button type="submit" class="btn btn-primary mb-3">
+                    Download Log
+                </button>
+            </form>
+        </div>
+    </div>
+
+   
+
+    
+
+    <div class="text-muted small mb-2">
+        Build: <span>@(Model.BuildNumber ?? "Latest")</span> ::
+        Environment: <span>@Model.SelectedEnv</span>
+    </div>
+
+    <div style="max-height: 60vh; overflow: auto;"
+         class="font-monospace bg-light p-3 border rounded">
+        <pre class="whitespace-pre-wrap">@Html.Raw(Model.LogsHtml)</pre>
+    </div>
+</div>

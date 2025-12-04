@@ -1,0 +1,107 @@
+﻿@model SystemModule.Pages.CodeQuality.GitHubSecurityViewModel
+
+<div style="background-color:#efefef; padding:10px;">
+
+    <!-- Header row -->
+    <div class="row mb-3">
+        <div class="col-md-9">
+            <label class="form-label fw-bold" style="font-size:16px;color:#0066CC;">
+                GitHub Security Issues
+            </label>
+        </div>
+
+        @if (Model == null)
+        {
+            <div class="alert alert-warning">GitHub security data not loaded.</div>
+            return;
+        }
+
+        <!-- Loader -->
+        <div class="col-md-1 text-center">
+            @if (Model.IsLoading)
+            {
+                <div class="spinner-border text-primary" role="status"></div>
+            }
+        </div>
+
+        <!-- Repo selector -->
+        <div class="col-md-2">
+            <form method="post" action="/system/CodeQuality?handler=ChangeRepo">
+                @Html.AntiForgeryToken()
+                <select asp-for="SelectedRepo"
+                        class="form-control"
+                        onchange="this.form.submit()">
+
+                    <option value="">-- Choose a repository --</option>
+
+                    @foreach (var r in Model.RepositoryList)
+                    {
+                        <option value="@r">@r</option>
+                    }
+                </select>
+            </form>
+        </div>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="row mb-4">
+        @foreach (var v in Model.Vulnerabilities)
+        {
+            <div class="col-md-3 mb-3">
+                <div class="card text-center h-100">
+                    <div class="card-body">
+                        <h5 class="card-title text-capitalize">@v.Severity CVEs</h5>
+
+                        <p class="display-6 fw-bold @v.ColorClass" style="font-size:24px;">
+                            @v.Count
+                        </p>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+</div>
+
+<!-- Alerts Table -->
+<div class="mb-4 mt-3">
+    <h5>Open Code Scanning Alerts</h5>
+
+    <div style="height:200px; overflow:auto;">
+        <table class="table table-bordered table-hover">
+            <thead class="table-light">
+                <tr>
+                    <th>Repository</th>
+                    <th>[Severity] Alert Type</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                @if (Model.Alerts.Any())
+                {
+                    @foreach (var alert in Model.Alerts)
+                    {
+                        <tr class="@(alert.Age > 30 ? "table-danger" : "")">
+                            <td>@Model.SelectedRepo</td>
+                            <td>@alert.Message</td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="2" class="text-center text-muted">No alerts</td>
+                    </tr>
+                }
+
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- External Dashboard -->
+<div class="text-center mb-4">
+    <a href="@Model.GitHubDashboardUrl" target="_blank" class="btn btn-outline-dark">
+        🔎 View GitHub Security Dashboard
+    </a>
+</div>

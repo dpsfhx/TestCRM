@@ -1,0 +1,63 @@
+﻿@page
+@model ArtifactHistoryModel
+@{
+    ViewData["Title"] = "Build Artifacts";
+}
+
+<div class="row">
+    <div class="col-md-1"></div>
+
+    <div class="col-md-10">
+        <h2 class="text-xl font-bold mb-4">Build Artifacts</h2>
+
+        <form method="post" asp-page-handler="Refresh">
+            <button type="submit" class="mb-4 px-4 py-1 btn btn-warning">
+                🔄 Refresh
+            </button>
+        </form>
+
+        <table class="table w-full border">
+            <thead class="bg-gray-200">
+                <tr>
+                    <th class="p-2 text-left">Filename</th>
+                    <th class="p-2 text-left">Size (KB)</th>
+                    <th class="p-2 text-left">Created</th>
+                    <th class="p-2 text-left">Download</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model.Artifacts.Count == 0)
+                {
+                    <tr>
+                        <td colspan="4" class="p-2 text-center text-gray-500">
+                            No artifacts found
+                        </td>
+                    </tr>
+                }
+                else
+                {
+                    @foreach (var f in Model.Artifacts)
+                    {
+                        <tr>
+                            <td class="p-2">@f.Name</td>
+                            <td class="p-2">@Model.FormatSize(f.SizeKb)</td>
+                            <td class="p-2">@f.Created.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss")</td>
+                            <td class="p-2">
+                                <a href="@Model.GetArtifactUrl(f)" target="_blank">Download</a> &nbsp;&nbsp;
+                                <a href="@Model.GetLogUrl(f)" target="_blank">Download Log</a>
+                            </td>
+                        </tr>
+
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<style>
+    th, td {
+        border-bottom: 1px solid #e5e7eb;
+    }
+</style>

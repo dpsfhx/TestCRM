@@ -1,0 +1,65 @@
+﻿.nav-link {
+    padding: 0.3rem 1rem;
+}
+
+.fhxmainmenu {
+    height: 50px;
+}
+
+    .fhxmainmenu > li {
+        padding: 8px;
+        font-size: 17px !important;
+    }
+
+        .fhxmainmenu > li:hover {
+            background-color: #0080FF;
+        }
+
+    .fhxmainmenu > .active {
+        background-color: #0080FF;
+    }
+
+.navbarfhx {
+    padding: 0px;
+}
+
+#navbarLogoutDropdown {
+    border-radius: 30px;
+    border: 2px solid #efefef;
+}
+
+#navbarLogoutDropdown {
+    background-color: #0080FF;
+}
+
+#navbarResourceDropdown:hover {
+    border-radius: 30px;
+    background-color: #0080FF;
+}
+
+#navbarLogoutDropdownMenu {
+    left: -50px !important;
+    margin-left: -50px;
+}
+
+.fhxmainmenu > li > a {
+    font-weight: 500;
+    color: white !important;
+}
+
+.fhxmainmenu > .active > .active {
+    /*opacity:0.8;*/
+}
+
+#navbarResourceDropdown{
+    color:white;
+}
+
+#navbarLogoutDropdown{
+    color:white;
+}
+
+.btn-sidebar {
+    background: #0080FF !important;
+    color: white !important;
+}

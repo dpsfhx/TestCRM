@@ -1,0 +1,33 @@
+﻿@model List<DeploymentRow>
+
+<div style="max-height:200px;overflow:auto">
+    <table class="min-w-full border text-sm table">
+        <thead>
+            <tr class="bg-gray-100">
+                <th class="p-2 border">Build ID</th>
+                <th class="p-2 border">Application</th>
+                <th class="p-2 border">Environment</th>
+                <th class="p-2 border">Deployment Date</th>
+                <th class="p-2 border">Status</th>
+                <th class="p-2 border">View Notes</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var row in Model)
+            {
+                <tr>
+                    <td class="p-2 border">@row.BuildId</td>
+                    <td class="p-2 border">@row.Application</td>
+                    <td class="p-2 border">@row.Environment</td>
+                    <td class="p-2 border">@row.DeploymentDate</td>
+                    <td class="p-2 border">@row.Status</td>
+                    <td class="p-2 border text-blue-500 underline">
+                        <a href="@row.NotesLink" target="_blank">Link</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+

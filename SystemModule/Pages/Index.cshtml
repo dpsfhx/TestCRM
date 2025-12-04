@@ -1,0 +1,107 @@
+﻿@page
+@model IndexModel
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container-fluid">
+    <!-- CONTENT -->
+    <div class="panel-body scrollingPanel" style="overflow-y: scroll;width: 100%;background-color:white">
+        <div class="tab-content" style="max-height:98vh">
+
+            <!-- TAB: DASHBOARD -->
+            <div class="tab-pane fade show active" id="divTabDashboard">
+                <h3>Development Dashboard</h3>
+
+                <!-- TOP METRICS -->
+                <div class="row">
+                    <div class="col-md-3">
+                        @await Html.PartialAsync("_MetricCard",
+                        new MetricCardVM { Label = "Successful Deployments", Count = Model.Counts.Success })
+                    </div>
+                    <div class="col-md-3">
+                        @await Html.PartialAsync("_MetricCard",
+                                                new MetricCardVM { Label = "Failed Deployments", Count = Model.Counts.Failed })
+                    </div>
+                    <div class="col-md-3">
+                        @await Html.PartialAsync("_MetricCard",
+                                                new MetricCardVM { Label = "Rollbacks", Count = Model.Counts.Rollback })
+                    </div>
+                    <div class="col-md-3">
+                        @await Html.PartialAsync("_MetricCard",
+                                                new MetricCardVM { Label = "Smoke Test Failures", Count = Model.Counts.SmokeFailures })
+                    </div>
+                </div>
+
+
+                <br />
+
+                <!-- SONAR -->
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="row" style="background-color:#efefef;padding-top:10px;padding-bottom:10px">
+
+                            <div class="col-md-10">
+                                <h5>SonarQube Issues</h5>
+                            </div>
+
+                            <div class="col-md-2 mb-2">
+                                <form method="post" asp-page-handler="ChangeEnvironment" class="mb-2">
+                                    @Html.AntiForgeryToken()
+
+                                    <select asp-for="Environment" class="form-control" onchange="this.form.submit()">
+                                        <option value="CRM-prod">FHX-CRM</option>
+                                        <option value="CRM-LoanApp">CRM-LoanApp</option>
+                                        <option value="FHX-Main-Website">FHX-Main-Website</option>
+                                        <option value="FHXMAP">FHX-MAP</option>
+                                        <option value="FHX-Service-App">FHX-Service-App</option>
+                                    </select>
+                                </form>
+
+
+
+                            </div>
+
+                            @foreach (var metric in Model.Metrics)
+                            {
+                                <div class="col-md-3 mb-3">
+                                    <div class="bg-white rounded-xl shadow p-4 text-center">
+                                        <div class="fw-bold @(metric.BestValue ? "" : "text-danger")">@metric.Value</div>
+                                        <div>@metric.Label</div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+
+                    </div>
+                </div>
+
+                <br />
+
+                <!-- FILTER PANEL -->
+                @await Html.PartialAsync("_DashboardFilterPanel", Model.Filters)
+
+                <br />
+
+                <!-- CHART -->
+                @await Html.PartialAsync("_DeploymentChart", Model.Chart)
+
+                <br />
+
+                <!-- TABLE -->
+                @await Html.PartialAsync("_DeploymentTable", Model.DeploymentRows)
+            </div>
+        </div>
+    </div>
+</div>
+
+
+@section Scripts {
+
+    <script>
+
+    </script>
+}
+
+

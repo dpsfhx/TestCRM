@@ -1,0 +1,24 @@
+﻿@page
+@model SystemModule.Pages.CodeQualityModel
+
+
+
+<div class="container py-4">
+
+    <div class="text-end text-muted small mb-3">
+        Last Updated: @Model.LastUpdated
+    </div>
+
+    <div>
+        <h3>SonarQube Code Analysis</h3>
+        <partial name="CodeQuality/SonarQubeMetric" model="Model.SonarModel" />
+    </div>
+
+    <br />
+
+    <div>
+        <h3>GitHub Security</h3>
+        <partial name="CodeQuality/GitHubSecurityView" model="Model.GitHubModel" />
+    </div>
+
+</div>

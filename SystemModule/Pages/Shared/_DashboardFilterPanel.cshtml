@@ -1,0 +1,40 @@
+﻿@model FilterPanelModel
+
+<form method="post" asp-page-handler="Filter" class="row">
+
+    <div class="col-md-2">
+        <select asp-for="Date" class="form-select" onchange="this.form.submit()">
+            <option value="">Date Range</option>
+            <option value="last7">Last 7 Days</option>
+            <option value="last30">Last 30 Days</option>
+        </select>
+    </div>
+
+    <div class="col-md-2">
+        <select asp-for="App" class="form-select" onchange="this.form.submit()">
+            <option value="">Application</option>
+            <option value="CRM-prod">FHX-CRM</option>
+            <option value="Loan Application">CRM-LoanApp</option>
+            <option value="FHX-New-Website">FHX-Main-Website</option>
+            <option value="FHXMAP">FHX-MAP</option>
+            <option value="FHX-Service-App">FHX-Service-App</option>
+        </select>
+    </div>
+
+    <div class="col-md-2">
+        <select asp-for="Env" class="form-select" onchange="this.form.submit()">
+            <option value="">Environment</option>
+            <option value="Prod">Prod</option>
+            <option value="Dev">Dev</option>
+        </select>
+    </div>
+
+    <div class="col-md-2">
+        <select asp-for="Compare" class="form-select" onchange="this.form.submit()">
+            <option value="">Compare</option>
+            <option value="Week">Week</option>
+            <option value="Month">Month</option>
+        </select>
+    </div>
+
+</form>
